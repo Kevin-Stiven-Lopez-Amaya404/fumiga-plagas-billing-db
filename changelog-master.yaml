@@ -1,3 +1,4 @@
 # Migraciones del esquema "billing" (dueno: fumiga-plagas-billing-service, ADR-004).
 databaseChangeLog:
   - include: { file: billing/001-schema.sql, relativeToChangelogFile: true }
+  - include: { file: billing/100-dcl-app-role.sql, relativeToChangelogFile: true }
